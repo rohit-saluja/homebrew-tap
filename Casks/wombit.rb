@@ -1,9 +1,9 @@
 # Written by scripts/release/release.sh publish (D169); edit the template, not the tap.
 cask "wombit" do
-  version "1.2"
-  sha256 "c3f010a9fdd1c81b8a76bdf147f7cb13fe481ec50510a8ec948fdba95768cb34"
+  version "1.2.1"
+  sha256 "6c6c75f6e8225d1300936c222f593db0cedcdd7d6754b7d50ec9de65bd13ea6f"
 
-  url "https://github.com/rohit-saluja/wombit-releases/releases/download/v#{version}/Wombit-#{version}.dmg"
+  url "https://download.wombit.app/Wombit-#{version}.dmg"
   name "Wombit"
   desc "Explains what is using the disk, and clears it safely"
   homepage "https://wombit.app/"
