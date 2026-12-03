@@ -1,7 +1,7 @@
 # Written by scripts/release/release.sh publish (D169); edit the template, not the tap.
 cask "wombit" do
-  version "1.2.1"
-  sha256 "6c6c75f6e8225d1300936c222f593db0cedcdd7d6754b7d50ec9de65bd13ea6f"
+  version "1.2.2"
+  sha256 "b8ba14012bceff9f5090bdf9bd241840588d721f3f7a905ec1e7d20060d36be6"
 
   url "https://download.wombit.app/Wombit-#{version}.dmg"
   name "Wombit"
